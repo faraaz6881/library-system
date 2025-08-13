@@ -1,0 +1,59 @@
+
+.sidebar{
+justify-content: center;
+align-items: center;
+    background-color: red;
+    width: 20%;
+    height: 100vh;
+    border-radius: 2%;
+    border-color: black;
+}
+#bookadd{
+    margin-left: 10% ;
+    margin-top: 30%;
+}
+.main{
+  width: 100%;
+  border-radius: 2%;
+}
+.header{
+    display: flex;
+    flex-direction: column;
+    background-color: green;
+    height: 10vh;
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: larger;
+    border-radius: 2%;
+}
+.shelf{
+   display: flex;
+   flex-direction: row;
+   margin: 1%;
+   background-color: aliceblue;
+   
+}
+.shelf > div {
+    margin-bottom: 16px;
+    padding: 12px;
+    background-color: beige;
+    border-radius: 8px;
+}
+body{
+    display: flex;
+    
+}
+
+h2{
+    margin-bottom: 4px;
+}
+.inbox{
+    width: 90%;
+}
+#submit-button{
+    margin-left: 34%;
+    margin-top: 20%;
+    font-size: larger;
+}
